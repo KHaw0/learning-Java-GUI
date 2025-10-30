@@ -7,11 +7,11 @@ public class Main {
         fr.setSize(600, 400);
         fr.setResizable(false);
 
-        JButton jb = new JButton("Button1");
-        fr.add(jb);
+
 
         fr.setLocationRelativeTo(null);
         fr.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         fr.setVisible(true);
     }
 }
+
